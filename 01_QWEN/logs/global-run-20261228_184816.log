@@ -1,0 +1,40 @@
+**********************
+PowerShell transcript start
+Start time: 20261228184816
+Username: DESKTOP-8JBGPNA\maniac00l
+RunAs User: DESKTOP-8JBGPNA\maniac00l
+Configuration Name: 
+Machine: DESKTOP-8JBGPNA (Microsoft Windows NT 10.0.19044.0)
+Host Application: C:\Users\maniac00l\AppData\Local\Microsoft\WindowsApps\Microsoft.PowerShell_8wekyb3d8bbwe\pwsh.exe -NoProfile -ExecutionPolicy Bypass -File C:\VI\Repack\RUN-GLOBAL-BATCH.ps1
+Process ID: 4868
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.19044
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Logging started: C:\VI\Repack\logs\global-run-20261228_184816.log
+[1/3] Scanning game directory for texture packs...
+Resuming from saved state (11 packs already completed).
+[2/3] Processing 57 texture packs globally (Press [P] anytime to pause)...
+PS>TerminatingError(Copy-Item): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\Games\GTA 6\Game\data\ttdb\maps\ttdb_maps_5_7.ttpf' because it is being used by another process."
+  [!] data\ttdb\maps\ttdb_maps_5_7.ttpf : The process cannot access the file 'C:\Games\GTA 6\Game\data\ttdb\maps\ttdb_maps_5_7.ttpf' because it is being used by another process.
+PS>TerminatingError(Copy-Item): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\Games\GTA 6\Game\data\ttdb\maps\ttdb_maps_6_7.ttpf' because it is being used by another process."
+  [!] data\ttdb\maps\ttdb_maps_6_7.ttpf : The process cannot access the file 'C:\Games\GTA 6\Game\data\ttdb\maps\ttdb_maps_6_7.ttpf' because it is being used by another process.
+PS>TerminatingError(Copy-Item): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: The process cannot access the file 'C:\Games\GTA 6\Game\data\ttdb\maps\ttdb_maps_7_7.ttpf' because it is being used by another process."
+  [!] data\ttdb\maps\ttdb_maps_7_7.ttpf : The process cannot access the file 'C:\Games\GTA 6\Game\data\ttdb\maps\ttdb_maps_7_7.ttpf' because it is being used by another process.
+  [+] data\ttdb\peds\decorations_0_3.ttpf : 790 optimized, 3 skipped (39:37)
+  [+] data\ttdb\peds\decorations_1_3.ttpf : 812 optimized, 5 skipped (35:45)
+  [+] data\ttdb\peds\decorations_2_3.ttpf : 807 optimized, 5 skipped (35:33)
+  [+] data\ttdb\peds\decorations_3_3.ttpf : 776 optimized, 1 skipped (02:08:18)
+
+  PAUSED. Press [R] to Resume or [X] to Save & Exit...
+  State saved. Exiting safely.
+**********************
+PowerShell transcript end
+End time: 20261229100037
+**********************

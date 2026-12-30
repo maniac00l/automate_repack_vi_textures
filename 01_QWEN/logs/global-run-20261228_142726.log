@@ -1,0 +1,24 @@
+**********************
+PowerShell transcript start
+Start time: 20261228142726
+Username: DESKTOP-8JBGPNA\maniac00l
+RunAs User: DESKTOP-8JBGPNA\maniac00l
+Configuration Name: 
+Machine: DESKTOP-8JBGPNA (Microsoft Windows NT 10.0.19044.0)
+Host Application: C:\Users\maniac00l\AppData\Local\Microsoft\WindowsApps\Microsoft.PowerShell_8wekyb3d8bbwe\pwsh.exe -NoProfile -ExecutionPolicy Bypass -File C:\VI\Repack\RUN-GLOBAL-BATCH.ps1
+Process ID: 2060
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.19044
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Logging started: C:\VI\Repack\logs\global-run-20261228_142726.log
+[1/3] Scanning game directory for texture packs...
+Resuming from saved state (10 packs already completed).
+[2/3] Processing 57 texture packs globally (Press [P] anytime to pause)...
+  [+] data\ttdb\maps\ttdb_maps_4_7.ttpf : 534 optimized, 591 skipped (03:54:57)

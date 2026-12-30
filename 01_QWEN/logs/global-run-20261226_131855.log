@@ -1,0 +1,39 @@
+**********************
+PowerShell transcript start
+Start time: 20261226131855
+Username: DESKTOP-8JBGPNA\maniac00l
+RunAs User: DESKTOP-8JBGPNA\maniac00l
+Configuration Name: 
+Machine: DESKTOP-8JBGPNA (Microsoft Windows NT 10.0.19044.0)
+Host Application: C:\Users\maniac00l\AppData\Local\Microsoft\WindowsApps\pwsh.exe -NoProfile -ExecutionPolicy Bypass -File C:\VI\Repack\RUN-GLOBAL-BATCH.ps1
+Process ID: 204
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.19044
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Logging started: C:\VI\Repack\logs\global-run-20261226_131855.log
+[1/3] Scanning game directory for texture packs...
+[2/3] Processing 57 texture packs globally...
+  [!] ttdb_peds_0_3.ttpf: first errors:
+      [1/11] hash_079DEC27675D998C (Bc5Unorm 4x4): resize exit=1
+      [2/11] hash_09F19FB6E30DE160 (Bc5Unorm 4x4): resize exit=1
+      [3/11] hash_0C1AA26DC89DE61C (Bc5Unorm 4x4): resize exit=1
+  [!] ttdb_peds_2_3.ttpf: first errors:
+      [4/11] hash_214F280AEAF69F9A (Bc5Unorm 4x4): resize exit=1
+      [5/11] hash_3E21E456D50B4F4A (Bc5Unorm 4x4): resize exit=1
+      [10/11] hash_CEEC01B6EB04C356 (Bc5Unorm 4x4): resize exit=1
+  [!] ttdb_peds_3_3.ttpf: first errors:
+      [1/13] hash_07AC05C343992EFF (Bc5Unorm 4x4): resize exit=1
+      [3/13] hash_1997ED892104C5A3 (Bc5Unorm 4x4): resize exit=1
+      [6/13] hash_320BA5B4D4CCB347 (Bc5Unorm 4x4): resize exit=1
+PS>TerminatingError(): "The pipeline has been stopped."
+**********************
+PowerShell transcript end
+End time: 20261227005027
+**********************

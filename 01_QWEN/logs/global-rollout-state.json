@@ -1,0 +1,22 @@
+{
+  "UpdatedAt": "2026-12-29T18:37:00.0594726-05:00",
+  "CompletedCount": 16,
+  "CompletedPaths": [
+    "data\\ttdb\\graphics\\ttdb_graphics.ttpf",
+    "data\\ttdb\\interiors\\ttdb_interiors_0_3.ttpf",
+    "data\\ttdb\\interiors\\ttdb_interiors_1_3.ttpf",
+    "data\\ttdb\\interiors\\ttdb_interiors_2_3.ttpf",
+    "data\\ttdb\\interiors\\ttdb_interiors_3_3.ttpf",
+    "data\\ttdb\\lighting\\lighting.ttpf",
+    "data\\ttdb\\maps\\ttdb_maps_0_7.ttpf",
+    "data\\ttdb\\maps\\ttdb_maps_1_7.ttpf",
+    "data\\ttdb\\maps\\ttdb_maps_2_7.ttpf",
+    "data\\ttdb\\maps\\ttdb_maps_3_7.ttpf",
+    "data\\ttdb\\maps\\ttdb_maps_4_7.ttpf",
+    "data\\ttdb\\peds\\decorations_0_3.ttpf",
+    "data\\ttdb\\peds\\decorations_1_3.ttpf",
+    "data\\ttdb\\peds\\decorations_2_3.ttpf",
+    "data\\ttdb\\peds\\decorations_3_3.ttpf",
+    "data\\ttdb\\maps\\ttdb_maps_5_7.ttpf"
+  ]
+}

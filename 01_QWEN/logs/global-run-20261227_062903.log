@@ -1,0 +1,96 @@
+**********************
+PowerShell transcript start
+Start time: 20261227062904
+Username: DESKTOP-8JBGPNA\maniac00l
+RunAs User: DESKTOP-8JBGPNA\maniac00l
+Configuration Name: 
+Machine: DESKTOP-8JBGPNA (Microsoft Windows NT 10.0.19044.0)
+Host Application: C:\Users\maniac00l\AppData\Local\Microsoft\WindowsApps\Microsoft.PowerShell_8wekyb3d8bbwe\pwsh.exe -NoProfile -ExecutionPolicy Bypass -File C:\VI\Repack\RUN-GLOBAL-BATCH.ps1
+Process ID: 4228
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.19044
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Logging started: C:\VI\Repack\logs\global-run-20261227_062903.log
+[1/3] Scanning game directory for texture packs...
+[2/3] Processing 57 texture packs globally...
+[1/57] ttdb_graphics.ttpf | Global ETA: ~00:00
+[2/57] ttdb_interiors_0_3.ttpf | Global ETA: ~01:41
+[3/57] ttdb_interiors_1_3.ttpf | Global ETA: ~10:45
+[4/57] ttdb_interiors_2_3.ttpf | Global ETA: ~15:11
+[5/57] ttdb_interiors_3_3.ttpf | Global ETA: ~17:58
+[6/57] lighting.ttpf | Global ETA: ~20:04
+[7/57] ttdb_maps_0_7.ttpf | Global ETA: ~17:45
+[8/57] ttdb_maps_1_7.ttpf | Global ETA: ~22:32
+[9/57] ttdb_maps_2_7.ttpf | Global ETA: ~25:43
+[10/57] ttdb_maps_3_7.ttpf | Global ETA: ~28:06
+[11/57] ttdb_maps_4_7.ttpf | Global ETA: ~29:48
+[12/57] ttdb_maps_5_7.ttpf | Global ETA: ~30:49
+[13/57] ttdb_maps_6_7.ttpf | Global ETA: ~31:26
+[14/57] ttdb_maps_7_7.ttpf | Global ETA: ~31:40
+[15/57] decorations_0_3.ttpf | Global ETA: ~32:04
+[16/57] decorations_1_3.ttpf | Global ETA: ~29:57
+[17/57] decorations_2_3.ttpf | Global ETA: ~28:12
+[18/57] decorations_3_3.ttpf | Global ETA: ~26:33
+[19/57] peds_loose.ttpf | Global ETA: ~25:05
+[20/57] ttdb_peds_0_3.ttpf | Global ETA: ~23:23
+[21/57] ttdb_peds_1_3.ttpf | Global ETA: ~22:26
+[22/57] ttdb_peds_2_3.ttpf | Global ETA: ~21:34
+[23/57] ttdb_peds_3_3.ttpf | Global ETA: ~20:42
+[24/57] octa_imposters.ttpf | Global ETA: ~19:53
+[25/57] ttdb_props_0_3.ttpf | Global ETA: ~18:57
+[26/57] ttdb_props_1_3.ttpf | Global ETA: ~18:32
+[27/57] ttdb_props_2_3.ttpf | Global ETA: ~18:02
+[28/57] ttdb_props_3_3.ttpf | Global ETA: ~17:34
+[29/57] ttdb_terrain_0_7.ttpf | Global ETA: ~17:10
+[30/57] ttdb_terrain_1_7.ttpf | Global ETA: ~18:04
+[31/57] ttdb_terrain_2_7.ttpf | Global ETA: ~18:40
+[32/57] ttdb_terrain_3_7.ttpf | Global ETA: ~19:12
+[33/57] ttdb_terrain_4_7.ttpf | Global ETA: ~19:31
+[34/57] ttdb_terrain_5_7.ttpf | Global ETA: ~19:39
+[35/57] ttdb_terrain_6_7.ttpf | Global ETA: ~19:38
+[36/57] ttdb_terrain_7_7.ttpf | Global ETA: ~19:34
+[37/57] ttdb_terrain_image_based_0_1.ttpf | Global ETA: ~19:24
+[38/57] ttdb_terrain_image_based_1_1.ttpf | Global ETA: ~18:16
+[39/57] platform.ttpf | Global ETA: ~17:10
+[40/57] ttdb_ui.ttpf | Global ETA: ~15:48
+[41/57] ttdb_vehicles_loose_0_1.ttpf | Global ETA: ~14:49
+[42/57] ttdb_vehicles_loose_1_1.ttpf | Global ETA: ~13:47
+[43/57] ttdb_vehicles.ttpf | Global ETA: ~12:47
+[44/57] ttdb_vfx.ttpf | Global ETA: ~11:39
+  [!] ttdb_vfx.ttpf: 7 failed, 42 skipped (left original)
+[45/57] ttdb_weapons.ttpf | Global ETA: ~10:33
+[46/57] weapon_liveries.ttpf | Global ETA: ~09:33
+[47/57] ttdb_peds.ttpf | Global ETA: ~08:33
+[48/57] ttdb_props.ttpf | Global ETA: ~07:32
+[49/57] ttdb_ui.ttpf | Global ETA: ~06:34
+[50/57] ttdb_vfx.ttpf | Global ETA: ~05:38
+[51/57] textures_loose.ttpf | Global ETA: ~04:44
+[52/57] ttdb_ui.ttpf | Global ETA: ~03:52
+[53/57] ttdb_maps.ttpf | Global ETA: ~03:02
+[54/57] ttdb_terrain_image_based.ttpf | Global ETA: ~02:14
+[55/57] ttdb_maps.ttpf | Global ETA: ~01:28
+[56/57] ttdb_terrain_image_based.ttpf | Global ETA: ~00:43
+[57/57] ttdb_vfx.ttpf | Global ETA: ~00:00
+
+GLOBAL ROLLOUT COMPLETE.
+Files scanned   : 57
+Files deployed  : 0
+Files w/ errors : 1
+Textures failed : 7
+Textures skipped: 4185 (already <=854x480)
+Total time      : 41:01
+Backups saved to: C:\VI\Repack\backups\global-rollout
+
+To rollback all changes, run:
+pwsh -NoProfile -ExecutionPolicy Bypass -File "C:\VI\Repack\RUN-GLOBAL-BATCH.ps1" -Action Rollback
+**********************
+PowerShell transcript end
+End time: 20261227071005
+**********************
